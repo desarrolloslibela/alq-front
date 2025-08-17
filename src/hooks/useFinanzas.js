@@ -1,0 +1,1 @@
+export function useFinanzas(){ /* custom hook futuro */ }

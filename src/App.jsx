@@ -1,35 +1,35 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { Routes, Route, Navigate } from 'react-router-dom'
+import Navbar from './components/Navbar'
+import ReservasList from './pages/Reservas/ReservasList'
+import CalendarioReservas from './pages/Reservas/CalendarioReservas'
+import LimpiezaHoy from './pages/Limpieza/LimpiezaHoy'
+import LimpiezaCalendario from './pages/Limpieza/LimpiezaCalendario'
+import ResumenMensual from './pages/Finanzas/ResumenMensual'
+import PorPropiedad from './pages/Finanzas/PorPropiedad'
+import PorCliente from './pages/Finanzas/PorCliente'
+import ClientesABM from './pages/Clientes/ClientesABM'
+import PropsABM from './pages/Propiedades/PropsABM'
+import Login from './pages/Login'
 
-function App() {
-  const [count, setCount] = useState(0)
-
+export default function App() {
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
+      <Navbar />
+      <div className="container py-3">
+        <Routes>
+          <Route path="/" element={<Navigate to="/reservas" replace />} />
+          <Route path="/reservas" element={<ReservasList />} />
+          <Route path="/reservas/calendario" element={<CalendarioReservas />} />
+          <Route path="/limpieza/hoy" element={<LimpiezaHoy />} />
+          <Route path="/limpieza/calendario" element={<LimpiezaCalendario />} />
+          <Route path="/finanzas/mensual" element={<ResumenMensual />} />
+          <Route path="/finanzas/propiedad" element={<PorPropiedad />} />
+          <Route path="/finanzas/cliente" element={<PorCliente />} />
+          <Route path="/clientes" element={<ClientesABM />} />
+          <Route path="/propiedades" element={<PropsABM />} />
+          <Route path="/login" element={<Login />} />
+        </Routes>
       </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
     </>
   )
 }
-
-export default App

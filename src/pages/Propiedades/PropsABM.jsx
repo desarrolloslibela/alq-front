@@ -1,0 +1,1 @@
+export default function PropsABM(){ return <h2>ABM Propiedades</h2> }

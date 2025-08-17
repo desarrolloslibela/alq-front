@@ -1,0 +1,1 @@
+export function useLimpieza(){ /* custom hook futuro */ }
