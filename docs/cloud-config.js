@@ -1,8 +1,6 @@
-// Optional: set the public connection parameters here for all devices.
-// Never put a password, service_role key or secret key here.
-// Leave blank to configure per browser from the login screen.
+// Public connection settings. Never add a service role key or password.
 window.ALQUILAME_CLOUD = {
-  url: "",
-  publishableKey: "",
+  url: "https://oeqtiriusbjlfytqqcxp.supabase.co",
+  publishableKey: "sb_publishable_y63AktAfh4eAUgpjLBZE1Q_JJJZp1cI",
   adminEmail: ""
 };
